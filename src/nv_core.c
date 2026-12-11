@@ -304,6 +304,10 @@ uint64_t nv_time_ns(void) {
     return (uint64_t)ts.tv_sec * 1000000000ull + (uint64_t)ts.tv_nsec;
 }
 
+/*
+Timing bullhi
+
+*/
 double nv_time_seconds(void) {
     return (double)nv_time_ns() / 1e9;
 }
